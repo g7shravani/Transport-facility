@@ -1,0 +1,32 @@
+.form{
+    position: relative;
+    top:2em;
+    left: 10em;
+}
+h2{
+    position: relative;
+    top: 2em;
+}
+label{
+    position: relative;
+    top: 5em;
+    right: 8em;
+}
+input{
+    position: relative;
+    top:4em;
+    left:3em;
+}
+select{
+    position: relative;
+    top:4em;
+    right:1.5em;
+}
+.timeInput{
+    position: relative !important;
+    right:2.5em !important
+}
+button{
+    position: relative;
+    top:4em;
+}

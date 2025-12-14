@@ -1,0 +1,29 @@
+<div class="ridePick" align="center">
+    <label>Vehicle Type:</label>
+    <select [(ngModel)]="vehicleFilter" (change)="load()">
+      <option value="">All Vehicles</option>
+      <option value="Car">Car</option>
+      <option value="Bike">Bike</option>
+    </select>
+  
+    <br><br><label style="margin-left:12px">Desired Time:</label>
+    <input type="time" [(ngModel)]="desiredTime" (change)="load()">
+</div>
+  
+ <div align="center" class="msg" *ngIf="rides.length === 0">No rides available.</div>
+  
+  <div class="card-container">
+    <div *ngFor="let r of rides" class="ride-card">
+  
+        <p><strong>{{ r.vehicleType }} - {{ r.vehicleNo }}</strong></p>
+        <p>Owner Emp Id: {{ r.employeeId }}</p>
+        <p>Time: {{ r.time }}</p>
+        <p>Pickup: {{ r.pickupPoint }}</p>
+        <p>Destination: {{ r.destination }}</p>
+        <p>Vacant Seats: {{ r.vacantSeats }}</p>
+      
+        <button (click)="book(r.id)" [disabled]="r.vacantSeats <= 0">Book</button>
+      
+      </div>
+  </div>
+  

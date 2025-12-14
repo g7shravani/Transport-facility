@@ -1,0 +1,51 @@
+<h2 align="center">Add a New Ride for {{ today | date:'dd MMMM yyyy' }}</h2>
+
+<div align="center">
+    <form  (ngSubmit)="addRide()" #rideForm="ngForm">
+
+        <div class="empId">
+          <label>Employee ID</label><br>
+          <input type="text" name="employeeId"
+                 [(ngModel)]="form.employeeId" required>
+        </div><br>
+      
+        <div>
+          <label>Vehicle Type</label><br>
+          <select name="vehicleType" [(ngModel)]="form.vehicleType" required>
+            <option value="Car">Car</option>
+            <option value="Bike">Bike</option>
+          </select>
+        </div><br>
+      
+        <div>
+          <label>Vehicle No</label><br>
+          <input type="text" name="vehicleNo" [(ngModel)]="form.vehicleNo" required>
+        </div><br>
+      
+        <div>
+          <label>Vacant Seats</label><br>
+          <input type="number" min="1" name="vacantSeats" [(ngModel)]="form.vacantSeats" required>
+        </div><br>
+      
+        <div>
+          <label>Time</label><br>
+          <div class="timeInput">
+            <input type="time" name="time" [(ngModel)]="form.time" required>
+          </div>
+          
+        </div><br>
+      
+        <div>
+          <label>Pickup Point</label><br>
+          <input type="text" name="pickupPoint" [(ngModel)]="form.pickupPoint" required>
+        </div><br>
+      
+        <div>
+          <label>Destination</label><br>
+          <input type="text" name="destination" [(ngModel)]="form.destination" required>
+        </div><br>
+      
+        <button type="submit">Add Ride</button>
+      
+      </form>
+</div>

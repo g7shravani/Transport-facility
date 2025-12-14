@@ -1,0 +1,27 @@
+.ridePick{
+    position: relative;
+    top:5em;
+}
+label{
+    position: relative;
+    right:2em;
+}
+.msg{
+    position: relative;
+    top:4em;
+    left:1em;
+    font-size: x-large;
+    color: blue;
+}
+.card-container{
+    position: relative;
+    top:14em;
+    left:5em;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+.card-container > div{
+    background-color: #91c6f1;
+    padding: 3em;
+    margin: 2em;
+}
